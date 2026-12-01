@@ -1,8 +1,6 @@
 # Bitcoin (BTC-USD) Next-Day Price Prediction using LSTM
 
 Deep Learning assignment: implementation of RNN / LSTM on a real case.
-
-**Author:** Kevin Reynald
 **Tools:** Python, TensorFlow/Keras, scikit-learn, pandas, yfinance, Google Colab
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/KevinReynald029/btc-lstm-price-prediction/blob/main/BTC_Price_Prediction_LSTM.ipynb)
@@ -225,7 +223,3 @@ pred_naive = close_all[test_days - 1]    # yesterday's close
 pip install -r requirements.txt
 jupyter notebook BTC_Price_Prediction_LSTM.ipynb
 ```
-
-## Disclaimer
-
-This repository is made for an academic assignment. The predictions are not financial advice.
